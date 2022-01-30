@@ -7,7 +7,7 @@ dotnet add package Gravatar.Extensions
 
 #### Code
 ```csharp
-using Gravatar.Extensions;
+using Gravatar;
 
 public class MyClass
 {
